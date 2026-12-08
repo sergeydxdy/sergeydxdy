@@ -8,12 +8,7 @@
 В мой стек входят Sklearn, Tensorflow для обучения нейронок на GPU, доводилось работать с LightGBM, Seaborn и Matplotlib для визуализации.
 Также встречался с фреймворками для работы с .pdf и .docx.
 
-Прямо сейчас работаю над ботом в телеграм с ИИ
-
-## Некоторые проекты
-[Антиспам ИИ бот](https://github.com/sergeydxdy/Antispam-AI-Telegram-bot/tree/main)
-[Проект с физикой](https://github.com/sergeydxdy/engine/tree/master)  
-[Маятник и ИИ](https://github.com/sergeydxdy/pendulum)
+Прямо сейчас работаю над лингвистической симуляцией
 
 ## Как меня найти
 🌏 Novosibirsk, Russia  
